@@ -19,3 +19,10 @@ Writes `entry.txt` into the given directory (default `/output`).
 ## License
 
 MIT — see `LICENSE`.
+
+The joke frames a dream as a story worth finishing.
+Spoilers make five minutes feel genuinely urgent.
+Negotiating with an alarm is instantly relatable.
+The twist promises a payoff the sleeper cannot miss.
+One sentence keeps the plea clear and quick.
+Every word earns its place in the excuse.
